@@ -2,6 +2,10 @@
 
 # Laravel Rust Keyable
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-keyable?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-keyable/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-keyable/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-keyable/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-keyable?style=flat-square)](LICENSE.md)
+
 API keys for any model of a [Laravel for Rust](https://laravel.com/rust/docs) app: hashed keys in an `api_keys` table, shown in plain text only once, and middleware that authenticates a request by its key and records when the key was last used.
 
 A Rust take on [givebutter/laravel-keyable](https://github.com/givebutter/laravel-keyable), the base of [filament-keyable](https://github.com/jeffersongoncalves/filament-keyable). Same design as [laravel-go-keyable](https://github.com/jeffersongoncalves/laravel-go-keyable).
